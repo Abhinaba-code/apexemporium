@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod_1",
+      "description": "A modern smartphone with a sleek design.",
+      "imageUrl": "https://images.unsplash.com/photo-1493811312557-83052f3ad8a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWFydHBob25lJTIwdGVjaHxlbnwwfHx8fDE3NjIwNzYyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone tech"
+    },
+    {
+      "id": "prod_2",
+      "description": "High-fidelity wireless headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1752055835405-40d9047f6266?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFkcGhvbmVzJTIwYXVkaW98ZW58MHx8fHwxNzYyMDMxMzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones audio"
+    },
+    {
+      "id": "prod_3",
+      "description": "A powerful and lightweight laptop for professionals.",
+      "imageUrl": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsYXB0b3AlMjBjb21wdXRlcnxlbnwwfHx8fDE3NjIwMjM1Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop computer"
+    },
+    {
+      "id": "prod_4",
+      "description": "A 4K Ultra HD Smart TV.",
+      "imageUrl": "https://images.unsplash.com/photo-1601944177325-f8867652837f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWFydCUyMHR2fGVufDB8fHx8MTc2MjA1ODM3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart tv"
+    },
+    {
+      "id": "prod_5",
+      "description": "A stylish and comfortable cotton t-shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1685883785814-42d0b197ae64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0c2hpcnQlMjBmYXNoaW9ufGVufDB8fHx8MTc2MjA0ODkyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tshirt fashion"
+    },
+    {
+      "id": "prod_6",
+      "description": "Classic blue denim jeans.",
+      "imageUrl": "https://images.unsplash.com/photo-1604072374690-0e7d7bddd54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxqZWFucyUyMGNsb3RoaW5nfGVufDB8fHx8MTc2MTk5MjM1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jeans clothing"
+    },
+    {
+      "id": "prod_7",
+      "description": "Comfortable and stylish running sneakers.",
+      "imageUrl": "https://images.unsplash.com/photo-1689357642277-65228ee23680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbmVha2VycyUyMHNob2VzfGVufDB8fHx8MTc2MjAwNjI2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sneakers shoes"
+    },
+    {
+      "id": "prod_8",
+      "description": "A warm and cozy hooded sweatshirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1732475530190-a7eb9f95ee01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxob29kaWUlMjBmYXNoaW9ufGVufDB8fHx8MTc2MTk5MzI3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hoodie fashion"
+    },
+    {
+      "id": "prod_9",
+      "description": "A minimalist wooden coffee table.",
+      "imageUrl": "https://images.unsplash.com/photo-1758977403865-f79e156415b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0YWJsZSUyMGZ1cm5pdHVyZXxlbnwwfHx8fDE3NjIwNzYyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "table furniture"
+    },
+    {
+      "id": "prod_10",
+      "description": "A comfortable and modern armchair.",
+      "imageUrl": "https://images.unsplash.com/photo-1736174558078-409c28a61b11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhcm1jaGFpciUyMGZ1cm5pdHVyZXxlbnwwfHx8fDE3NjIwNzYyNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "armchair furniture"
+    },
+    {
+      "id": "prod_11",
+      "description": "A set of decorative throw pillows.",
+      "imageUrl": "https://images.unsplash.com/photo-1442264213644-c70f728853df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaWxsb3dzJTIwZGVjb3J8ZW58MHx8fHwxNzYyMDc2MjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pillows decor"
+    },
+    {
+      "id": "prod_12",
+      "description": "A sleek and modern desk lamp.",
+      "imageUrl": "https://images.unsplash.com/photo-1570883004669-aee1b5d41e4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYW1wJTIwbGlnaHRpbmd8ZW58MHx8fHwxNzYyMDA3ODE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lamp lighting"
+    },
+    {
+      "id": "prod_13",
+      "description": "A professional-grade basketball.",
+      "imageUrl": "https://images.unsplash.com/photo-1734495864988-64190951ce0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYXNrZXRiYWxsJTIwc3BvcnR8ZW58MHx8fHwxNzYyMDc1MDc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "basketball sport"
+    },
+    {
+      "id": "prod_14",
+      "description": "A high-quality yoga mat.",
+      "imageUrl": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx5b2dhJTIwbWF0fGVufDB8fHx8MTc2MjA1NzQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga mat"
+    },
+    {
+      "id": "prod_15",
+      "description": "A set of adjustable dumbbells.",
+      "imageUrl": "https://images.unsplash.com/photo-1662385929980-e4a32fcbb07c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkdW1iYmVsbHMlMjBmaXRuZXNzfGVufDB8fHx8MTc2MjA3NTA3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dumbbells fitness"
+    },
+    {
+      "id": "prod_16",
+      "description": "A durable and spacious sports backpack.",
+      "imageUrl": "https://images.unsplash.com/photo-1699960122467-b8d2a13a15da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYWNrcGFjayUyMHNwb3J0fGVufDB8fHx8MTc2MjA3NjI2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack sport"
+    }
+  ]
 }
